@@ -71,8 +71,5 @@ $('#create-pdf').onclick=async()=>{
   }catch(e){$('#pdf-status').textContent=e.message;}finally{$('#create-pdf').disabled=false;}
 };
 $('#cancel-pdf').onclick=()=>$('#pdf-dialog').close();$('#save-work').onclick=saveFile;$('#load-work').onclick=()=>$('#work-file').click();$('#export-pdf').onclick=()=>openPdf();$('#overview-link').onclick=overview;$('#back-overview').onclick=overview;$('.brand').onclick=e=>{e.preventDefault();overview()};$('#role').onclick=()=>{teacher=!teacher;render();window.scrollTo({top:0,behavior:'smooth'})};
-let pencilMode=false;try{pencilMode=localStorage.getItem('ireland-pencil-mode')==='true'}catch{}
-function applyPencil(){document.body.classList.toggle('pencil-mode',pencilMode);$('#pencil-mode').setAttribute('aria-pressed',String(pencilMode));$('#pencil-mode').textContent=pencilMode?'✎ Apple Pencil · on':'✎ Apple Pencil';$('#pencil-guide').hidden=!pencilMode;}
-$('#pencil-mode').onclick=()=>{pencilMode=!pencilMode;applyPencil();if(pencilMode)$('#pencil-guide').open=true;try{localStorage.setItem('ireland-pencil-mode',String(pencilMode))}catch{}};
-render();applyPencil();
+render();
 if(document.modelContext?.registerTool){try{document.modelContext.registerTool({name:'get_learning_station_state',description:'Read the active chapter, step and count of filled fields in the local Ireland portfolio.',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true},execute(input){if(!input||Object.keys(input).length)throw new Error('Expected an empty object');return {chapter:work.active,step:work.step+1,entries:Object.values(work.chapters).reduce((n,c)=>n+Object.values(c.answers).filter(v=>v.trim()).length,0),storage:'browser-local with project-file export'}}})}catch{}}

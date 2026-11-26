@@ -6,4 +6,4 @@ body{padding-bottom:75px}.suggestion-admin{max-width:850px;margin:auto;padding:3
 @media(max-width:600px){.suggestion-launch{right:12px;bottom:max(12px,env(safe-area-inset-bottom));font-size:13px;padding:12px 15px}#suggestion-dialog{padding:19px}#suggestion-dialog h2{font-size:24px}}
 @media print{.suggestion-launch,#suggestion-dialog{display:none!important}body{padding-bottom:0}}
 
-#suggestion-dialog textarea{min-height:220px}#suggestion-dialog .suggestion-pencil,#suggestion-dialog .suggestion-draft-status{font-size:13px}.suggestion-admin button{min-height:48px}.suggestion-admin header{position:static}
+#suggestion-dialog textarea{min-height:220px}#suggestion-dialog .suggestion-draft-status{font-size:13px}.suggestion-admin button{min-height:48px}.suggestion-admin header{position:static}

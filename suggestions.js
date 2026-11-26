@@ -10,7 +10,7 @@
  <p>Was fehlt, ist unklar oder funktioniert nicht?</p><p class="suggestion-context"></p>
  <label for="suggestion-name">Dein Name</label><input id="suggestion-name" type="text" maxlength="80" required autocomplete="off" aria-describedby="suggestion-privacy">
  <label for="suggestion-text">Dein Verbesserungsvorschlag</label><textarea id="suggestion-text" rows="7" maxlength="1800" required placeholder="Hier kannst du deine Idee oder ein Problem beschreiben …" aria-describedby="suggestion-count suggestion-privacy"></textarea>
- <small id="suggestion-count">0 / 1.800 Zeichen</small><p class="suggestion-pencil">Apple Pencil: Bei aktiviertem „Kritzeln“ direkt in dieses Textfeld schreiben.</p>
+ <small id="suggestion-count">0 / 1.800 Zeichen</small>
  <p id="suggestion-privacy" class="suggestion-privacy">Mit „Vorschlag senden“ übermittelst du deinen Namen, deinen Vorschlag und den Seitenbezug an die Sammlung deiner Lehrkraft. Bitte keine weiteren persönlichen Daten oder Namen anderer Personen eintragen. Name, Text, Kapitel/Lernschritt und Zeitpunkt werden in der geschützten Sammlung deiner Lehrkraft bei Cloudflare gespeichert. Keine Weitergabe an eine KI. Ohne Anmeldung oder Code. Du kannst jederzeit weitere Vorschläge senden.</p>
  <button type="submit" class="suggestion-send">Vorschlag senden</button><p class="suggestion-status" role="status" aria-live="polite"></p><p class="suggestion-draft-status"></p>
  <a class="suggestion-teacher" href="suggestions-teacher.html" target="_blank" rel="noopener">Für die Lehrkraft: Sammlung herunterladen ↗</a></form>`;
